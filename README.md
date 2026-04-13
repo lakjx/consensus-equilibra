@@ -1,3 +1,7 @@
+This repository corresponds to the paper [Beyond Compromise: Pareto-Lenient Consensus for Efficient Multi-Preference LLM Alignment](https://arxiv.org/abs/2604.05965), accepted by ACL 2026 Findings. 
+
+Note that this is a research project and, by definition, is unstable. Please write to us if you find something not correct or strange. We are sharing the codes under the condition that reproducing full or part of codes must cite the paper.
+
 
 ## Key Features
 
